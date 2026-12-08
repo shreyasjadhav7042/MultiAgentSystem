@@ -1,0 +1,21 @@
+# Core LangChain framework and LCEL
+langchain
+langchain-core
+
+# Google Gemini integration for LangChain
+langchain-google-genai
+
+# ReAct-style agents and agent orchestration
+langgraph
+
+# Tavily search tool integration
+langchain-tavily
+tavily-python
+
+# BeautifulSoup web-page parsing
+beautifulsoup4
+requests
+
+# Environment-variable and configuration management
+python-dotenv
+pydantic
